@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--ground);
+}
+.navigation{
+  display: flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.buttons a:hover { color: var(--ink); text-decoration: underline; }
+.buttons{
+  font-size: 21px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display:flex;
+  gap: 1.75rem;
+}
+.About{
+  padding:50px;
+  background-color: lightgray;
+  display: grid;
+  grid-template-columns:repeat(3,1fr);
+  gap: 1rem;
+}
+@media screen and (max-width: 900px) {
+
+    .About {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+    }
+
+}
+@media screen and (max-width: 600px) {
+
+    .navigation {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .buttons {
+      display: flex;
+        gap: 10px;
+    }
+
+    .About {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .About img {
+        width: 100%;
+        height: auto;
+    }
+
+    .Courses, .Contact {
+        padding: 20px;
+    }
+
+}
+.sidebar {
+    background-color: #e4edf7;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+.sidebar h2 {
+    color: #142b4a;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+}
+
+.sidebar a {
+    color: #245f9c;
+}
+
+
+figure {
+    margin: 15px 0;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #555;
+}
+
+.Contact {
+    padding: 30px;
+    background-color: lightgray;
+}
+footer {
+    background-color: aliceblue;
+    text-align: center;
+    padding: 20px;
+}
+    .Courses{
+        padding: 20px;
+    }
